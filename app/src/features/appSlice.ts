@@ -6,7 +6,7 @@ export interface IMessage {
     author?: string;
     message: string;
     image?: string;
-    createdAt: string;
+    dateTime: string;
 }
 
 interface IState {
@@ -23,6 +23,7 @@ const initialState: IState = {
 
 export const fetchMessages = createAsyncThunk("app/fetchMessages", async () => {
     const response = await axiosMessages.get("/messages");
+    console.log(response.data)
     return response.data;
 });
 
@@ -40,6 +41,7 @@ export const sendMessages = createAsyncThunk(
                 formData.append("image", image)
             }
             const response = await axiosMessages.post("/messages", formData);
+            console.log(formData)
             return response.data;
         } catch (error) {
             return rejectWithValue(error.response?.data?.message || "Failed to send message");
