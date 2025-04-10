@@ -1,0 +1,33 @@
+[
+  {
+    "id": "1744050642090",
+    "author": "Marzhan",
+    "message": "Hello, world!",
+    "dateTime": "2025-04-07T18:30:42.090Z"
+  },
+  {
+    "id": "1744051590850",
+    "message": "Hello, world!",
+    "dateTime": "2025-04-07T18:46:30.850Z"
+  },
+  {
+    "id": "1744054744232",
+    "author": "Anonymous",
+    "message": "qq",
+    "dateTime": "2025-04-07T19:39:04.232Z",
+    "image": "/uploads/553082f7-2e5c-4560-be57-6c297dc0ebf8.jpg"
+  },
+  {
+    "id": "1744056190941",
+    "author": "tt",
+    "message": "test",
+    "dateTime": "2025-04-07T20:03:10.942Z",
+    "image": "/uploads/c3396371-a00a-41f3-b6d5-996937a7c42c.png"
+  },
+  {
+    "id": "1744056216354",
+    "author": "Anonymous",
+    "message": "qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+    "dateTime": "2025-04-07T20:03:36.354Z"
+  }
+]
